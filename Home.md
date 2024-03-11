@@ -2,6 +2,8 @@ Welcome to the past-foward-backend wiki!
 
 ### 🤙 약속
 도움이 필요하면 당근🥕 구조 요청하기
+매주 화/토요일 팀 회의 참석하기
+적극적으로 의견 공유하기
 
 ### 👥 팀원 소개
 | Name | GitHub | Role |
