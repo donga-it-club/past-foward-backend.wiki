@@ -1,4 +1,8 @@
 Welcome to the past-foward-backend wiki!
+
+### 🤙 약속
+도움이 필요하면 당근🥕 구조 요청하기
+
 ### 👥 팀원 소개
 | Name | GitHub | Role |
 | --- | --- | --- |
