@@ -5,6 +5,12 @@ Welcome to the past-foward-backend wiki!
 - 매주 화/토요일 팀 회의 참석하기
 - 적극적으로 의견 공유하기
 
+> 개발 참고 자료
+
+[Figma](https://www.figma.com/file/zJaBNvTvLlG0d9h5TILICj/Past-Forward-Web-Site?type=design&node-id=0-1&mode=design&t=Q3WMIlloGN1A3noD-0)
+[기능 명세서](https://www.notion.so/0ea56aadc0b64631b4c87296327009eb?pvs=21)
+
+
 ### 👥 팀원 소개
 | Name | GitHub | Role |
 | --- | --- | --- |
