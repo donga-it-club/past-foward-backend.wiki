@@ -10,7 +10,7 @@
 | /retrospectives | DELETE | 회고 삭제| 
 | /retrospectives/{retrospectiveId}| GET|  회고 단일 조회 |
 | /retrospectives/{retrospectiveId}/share-url| GET| 공유 링크 |
-| /sections/{sectionId}| POST | 특정 섹션 추가| 
+| /sections| POST | 특정 섹션 추가| 
 | /sections/{sectionId} | PUT | 특정 섹션 내용 수정| 
 | /sections/{sectionId}| DELETE | 특정 섹션 삭제| 
 | /sections/{sectionId}/likes| POST | 특정 세션 좋아요 기능| 
